@@ -42,7 +42,6 @@ Pull Requests
 * Merging into master should always be a fast forward (as should into dev). The complicated merges should all be resolved on User Story branches.
 
 ## BLACKBOX UNIT TESTS
-Modified from Unittest-project-1.pdf in Week 2 module
 * Identify areas of code to unit test and implement unit tests in your project.
 * Tests can be added before or after implementation.
 * Individuals must write unit tests in each sprint (at least 4 per team member per Sprint).
