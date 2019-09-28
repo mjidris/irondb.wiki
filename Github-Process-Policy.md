@@ -18,7 +18,7 @@ This page provides the policies and guidelines that are to be implemented during
 
 ## Merging & Pull Requests
 * All merges to the develop and master branch must be done via pull requests.
-* Pull Requests to dev and master branch should always be fast-forwards. That is to say, there should never be any merge conflicts.
+* Pull Requests to develop and master branch should always be fast-forwards. That is to say, there should never be any merge conflicts.
 * All pull requests to develop and master must have at least two team members approving the merge. If two team members collaborated on the branch being merged, ideally two other members would be performing the review. 
 * All merges to the master branch should be performed by the team member managing the github repository. In the event this person is unavailable to perform the merge, another team member can substitute, however, they must document this in the pull-request.
 * Similar to commits, all pull-requests must document the following:
