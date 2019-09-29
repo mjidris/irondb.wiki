@@ -3,8 +3,8 @@ This page provides the policies and guidelines that are to be implemented during
 ## Branches
 * The master branch should always have a working/stable copy of the project.
 * The dev branch should also have a working copy of the project. It can “break” periodically as this is where the most up-to-date development is being done. 
-* Team members must create one branch per user story. The branches name must be “US#” where # is the user story’s unique number. (eg. US78). _(This is subject to further discussion)
-* Team members are free to create sub-branches off of user story branches for different tasks. These should be named as “US#-Task#”. (eg. US63-Task15) (Again, subject to further discussion)_
+* Team members must create one branch per user story. The branches name must be “US#” where # is the user story’s unique number. (eg. US78).
+* Team members are free to create sub-branches off of user story branches for different tasks. These should be named as “US#-Task#”. (eg. US63-Task15)
 * Branch names can also include a small description of the feature being developed. (eg. US15-update-documentation)
 * _(can consider adding a requirement to delete completed branches upon successfully merging. May not make 100% sense from a grading standpoint.)_
 
