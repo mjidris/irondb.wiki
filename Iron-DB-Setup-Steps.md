@@ -6,6 +6,6 @@
 6. Change into the root directory of the project folder and enter `./iron.sh -i` to install all the docker images. This may take a while. You can verify all your images were installed by typing `docker images` into your terminal.
 7. Run the images with `./iron.sh -l`
 8. Open a web browser and navigate to http://localhost:3001 to view the website.
-9. Shutdown all the images with `.iron/sh -s`
+9. Shutdown all the images with `./iron.sh -s`
  
 **Note:** I setup the system on a mac using terminal. These steps should work with any bash terminal on linux. For windows command line will not be able to run the iron.sh shell script. You may be able to get it to run in powershell though.
